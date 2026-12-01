@@ -1,4 +1,4 @@
-# 🏃 The Last Runner:  Operation Lazarus
+# 🏃 The Last Runner:  Lazarus Protocol
 
 > *...krrk... čuje li me itko?*
 > *Ako ovo primaš, ostani nisko, štedi streljivo i ne vjeruj tišini.*
