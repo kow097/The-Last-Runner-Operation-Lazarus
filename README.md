@@ -17,8 +17,8 @@ No netko i dalje mora prenijeti ono što drugi ne mogu. Zovu ih **Runnerima**.
 | Poglavlje | Stanje | Trajanje* | Pokretanje |
 |:---:|:---:|:---:|:---:|
 | **I** | 🟢 Dostupno | ⏱️ 30–60 min | [**IGRAJ**](https://kow097.github.io/The-Last-Runner-Operation-Lazarus/chapter1.html) |
-| **II** | 🟡 U izradi | ⏱️ Još nepoznato | [**IGRAJ**](https://kow097.github.io/The-Last-Runner-Operation-Lazarus/chapter2.html) |
-| **III** | ⚪ Uskoro | ⏱️ Još nepoznato | 🔒 |
+| **II** | 🟢 Dostupno | ⏱️ 45-60 min | [**IGRAJ**](https://kow097.github.io/The-Last-Runner-Operation-Lazarus/chapter2.html) |
+| **III** | 🟡 U izradi | ⏱️ Još nepoznato | 🔒 |
 | **IV** | ⚪ Uskoro | ⏱️ Još nepoznato | 🔒 |
 
 <sub>* Okvirna procjena za cijelo poglavlje. Ovisi o stilu igre, istraživanju i broju pokušaja.</sub>
